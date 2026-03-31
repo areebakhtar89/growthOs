@@ -20,5 +20,6 @@ class Config:
     SUPABASE_URL: str = os.getenv("SUPABASE_URL", "")
     SUPABASE_KEY: str = os.getenv("SUPABASE_KEY", "")
     SENDGRID_API_KEY: str = os.getenv("SENDGRID_API_KEY", "")
+    HF_TOKEN: str = os.getenv("HF_TOKEN", "")
 
 config = Config()
